@@ -1,0 +1,32 @@
+{
+  "A": {
+    "content_dist": 0.3632,
+    "style_dist": 0.4961,
+    "ssim": 0.8065,
+    "color_dist": 0.0086,
+    "seconds": 44.3,
+    "evals": 43,
+    "sha256": "48df9867d82c683e",
+    "pixel_sha256_full": "48df9867d82c683ec3f5622ea11a1c0f803a4f7746b0d6918e9f7f1f3a5468cf"
+  },
+  "B": {
+    "content_dist": 0.6684,
+    "style_dist": 0.478,
+    "ssim": 0.9423,
+    "color_dist": 0.0087,
+    "seconds": 45.3,
+    "evals": 43,
+    "sha256": "8f827e560c5ff05b",
+    "pixel_sha256_full": "8f827e560c5ff05be0c10ac2900009eaac0bb1a1deb8bcc75ac21e143296ec19"
+  },
+  "A_repeat": {
+    "content_dist": 0.3632,
+    "style_dist": 0.4961,
+    "ssim": 0.8065,
+    "color_dist": 0.0086,
+    "seconds": 43.8,
+    "evals": 43,
+    "sha256": "48df9867d82c683e",
+    "pixel_sha256_full": "48df9867d82c683ec3f5622ea11a1c0f803a4f7746b0d6918e9f7f1f3a5468cf"
+  }
+}

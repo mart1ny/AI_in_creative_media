@@ -1,0 +1,8 @@
+# Источники и происхождение
+
+- Исходный учебный код: приложенный пользователем src (3).zip; файлы src сохранены без изменения. Результаты преподавателя из summary14.txt и JSON находятся в reference, они не подменяют собственный прогон.
+- Изображение содержания: stabilityai/sd-turbo, ревизия b261bac6fd2cf515557d5d0707481eafa0485ec2, seed 101, float32 CPU, бриф робототехнической афиши из prep14.py. [Карточка](https://huggingface.co/stabilityai/sd-turbo), [лицензия фиксированной ревизии](https://huggingface.co/stabilityai/sd-turbo/blob/b261bac6fd2cf515557d5d0707481eafa0485ec2/LICENSE.md). Коммерческие условия следует сверять с лицензионным текстом, а не с обозначением в методичке. Веса не распространяются в архиве работы.
+- Стиль: [The Great Wave off Kanagawa.jpg](https://commons.wikimedia.org/wiki/File:The_Great_Wave_off_Kanagawa.jpg), цифровая фотография современной перегравированной копии по произведению Кацусики Хокусая «Большая волна в Канагаве» (оригинал около 1830–1832); авторы копии неизвестны. Страница отмечает верную репродукцию произведения в общественном достоянии. Проверено 12.12.2026. Это другая цифровая копия той же композиции, чем файл Tsunami_by_hokusai_19th_century.jpg из prep14.py; конкретный URL и SHA-256 зафиксированы в паспорте. Числа могут отличаться от преподавательских.
+- VGG19: [torchvision](https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.vgg19.html), IMAGENET1K_V1. Использование фиксированной сети признаков.
+- Метод: Gatys, Ecker, Bethge, [A Neural Algorithm of Artistic Style](https://arxiv.org/abs/1508.06576), 2015.
+- Сохранение цвета: Gatys et al., [Preserving Color in Neural Artistic Style Transfer](https://arxiv.org/abs/1606.05897), 2016.

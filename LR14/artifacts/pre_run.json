@@ -1,0 +1,43 @@
+{
+  "time_utc": "2026-12-12T07:56:04.361824+00:00",
+  "variant": 3,
+  "A": {
+    "size": 192,
+    "content_layer": "relu4_2",
+    "style_layers": [
+      "relu1_1",
+      "relu2_1",
+      "relu3_1",
+      "relu4_1",
+      "relu5_1"
+    ],
+    "ratio": 0.01,
+    "init": "content",
+    "steps": 40,
+    "color": "full",
+    "seed": 101
+  },
+  "B": {
+    "size": 192,
+    "content_layer": "relu2_2",
+    "style_layers": [
+      "relu1_1",
+      "relu2_1",
+      "relu3_1",
+      "relu4_1",
+      "relu5_1"
+    ],
+    "ratio": 0.01,
+    "init": "content",
+    "steps": 40,
+    "color": "full",
+    "seed": 101
+  },
+  "hypothesis": "SSIM +>0.03; content_dist +>0.03; style delta<0.03; color delta<0.005",
+  "tolerances": {
+    "content_dist": 0.03,
+    "style_dist": 0.03,
+    "ssim": 0.03,
+    "color_dist": 0.005
+  }
+}
