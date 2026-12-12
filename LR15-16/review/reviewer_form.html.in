@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Слепая оценка афиш · Раунд 2</title>
+<style>
+:root { color-scheme: light; font-family: system-ui, sans-serif; color: #172a3d; background: #f0f3f6; }
+body { margin: 0; }
+main { max-width: 880px; padding: 2rem 1rem 4rem; margin: auto; }
+h1, h2 { line-height: 1.15; }
+p, li { line-height: 1.55; }
+section, fieldset { border: 1px solid #d5dfe6; border-radius: .6rem; padding: 1rem; margin: 1rem 0; background: white; }
+legend { font-weight: 700; padding: 0 .45rem; }
+figure { margin: .5rem 0 1rem; }
+.reference { float: right; margin: 0 0 .75rem 1.1rem; max-width: 40%; }
+.reference img { width: 100%; max-width: 192px; }
+.poster { width: 192px; height: 192px; background-repeat: no-repeat; }
+fieldset { display: grid; grid-template-columns: 192px 1fr; gap: .75rem 1.25rem; }
+.fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: .7rem; }
+label { display: grid; align-content: start; gap: .2rem; }
+input, select, textarea, button { font: inherit; padding: .45rem; }
+textarea, .full { grid-column: 1 / -1; }
+button { background: #173c60; color: white; border: 0; border-radius: .5rem; padding: .7rem 1rem; }
+@media (max-width: 600px) { fieldset { grid-template-columns: 1fr; } }
+</style>
+<main>
+<h1>Слепая оценка афиш · Раунд 2</h1>
+<p>Оценивайте изображения самостоятельно по номерам. Откройте этот файл в браузере, заполните форму и скачайте CSV. Достаточно псевдонима. Файл работает без интернета.</p>
+<section>
+<figure class="reference"><img src="@REF_IMAGE@" alt="Кроп гравюры Хокусая «Большая волна в Канагаве»"><figcaption>Референс стиля</figcaption></figure>
+<h2>Бриф фестиваля робототехники</h2>
+<p>На афише должна читаться механическая рука и одна из шести тем: конвейер, шагающий робот, подводный дрон, марсоход, сортировка посылок, роботы-футболисты. Нужна сине-янтарная гамма. Текст, логотипы и люди исключаются.</p>
+<ul>
+<li><strong>К1, бриф.</strong> 3 — сюжет угадывается, но рука или гамма выражены частично. 4 — тема и рука читаются, оба цвета различимы. 5 — рука сразу отделяется от фона, тема и палитра ясны.</li>
+<li><strong>К2, стиль.</strong> 3 — есть отдельные волнистые детали. 4 — видны несколько признаков референса. 5 — характерные контуры и фактура согласованы по всему изображению.</li>
+<li><strong>К3, пригодность.</strong> 3 — предмет узнаваем, но фон перегружен или артефакт мешает. 4 — предмет читается сразу, небольшие дефекты не отвлекают. 5 — ясный центр композиции, формы и фон без заметных помех.</li>
+</ul>
+<p>Для каждого критерия 1 означает отсутствие свойства или серьёзный дефект, 2 — слабое проявление. Для допуска «Рука» нужен отдельный механический манипулятор. Для допуска «Палитра» оба цвета должны быть различимы. Нейтральный металл не считается янтарным.</p>
+</section>
+<form id="review">
+<label>Псевдоним <input name="reviewer" required maxlength="40"></label>
+<p><label>Оценивал самостоятельно, по слепому листу и референсу
+<select name="independent" required><option value="">Выберите</option><option value="yes">Да</option><option value="no">Нет</option></select>
+</label></p>
+<div id="items"></div>
+<button type="submit">Скачать заполненный CSV</button>
+<p id="status" role="status"></p>
+</form>
+</main>
+<script>
+const sheet = "@SHEET_IMAGE@";
+const sheetHash = "@SHEET_SHA@";
+const fields = [
+  ["k1", "К1. Бриф", true], ["k2", "К2. Стиль", true], ["k3", "К3. Пригодность", true],
+  ["arm", "Рука читается", false], ["palette", "Оба цвета видны", false],
+  ["clean", "Нет текста, логотипа и людей", false],
+];
+const form = document.getElementById("review");
+const items = document.getElementById("items");
+for (let number = 1; number <= 12; number++) {
+  const panel = document.createElement("fieldset");
+  const legend = document.createElement("legend");
+  legend.textContent = "Афиша " + number;
+  panel.append(legend);
+  const poster = document.createElement("div");
+  poster.className = "poster";
+  poster.setAttribute("role", "img");
+  poster.setAttribute("aria-label", "Слепая афиша " + number);
+  poster.style.backgroundImage = "url(" + sheet + ")";
+  poster.style.backgroundPosition = "-" + ((number - 1) % 4) * 192 + "px -" +
+    (Math.floor((number - 1) / 4) * 214 + 22) + "px";
+  panel.append(poster);
+  const controls = document.createElement("div");
+  controls.className = "fields";
+  for (const [name, title, rating] of fields) {
+    const label = document.createElement("label");
+    label.append(title);
+    const select = document.createElement("select");
+    select.name = number + "." + name;
+    select.required = true;
+    select.add(new Option("Выберите", ""));
+    for (const [code, text] of rating ? [1,2,3,4,5].map(x => [x,x]) : [[1,"Да"],[0,"Нет"]]) {
+      select.add(new Option(text,code));
+    }
+    label.append(select);
+    controls.append(label);
+  }
+  const note = document.createElement("label");
+  note.className = "full";
+  note.append("Комментарий (по желанию)");
+  const input = document.createElement("textarea");
+  input.name = number + ".comment";
+  input.rows = 2;
+  note.append(input);
+  controls.append(note);
+  panel.append(controls);
+  items.append(panel);
+}
+const quote = value => '"' + String(value).replaceAll('"','""') + '"';
+form.addEventListener("submit", event => {
+  event.preventDefault();
+  const data = new FormData(form);
+  if (!data.get("reviewer").trim()) {
+    document.getElementById("status").textContent = "Введите псевдоним.";
+    return;
+  }
+  const now = new Date().toISOString();
+  const header = ["id", ...fields.map(field => field[0]), "comment", "round", "sheet_sha256", "reviewer", "completed_utc", "independent"];
+  const rows = [header];
+  for (let number = 1; number <= 12; number++) {
+    rows.push([number, ...fields.map(field => data.get(number + "." + field[0])), data.get(number + ".comment"),
+      2, sheetHash, data.get("reviewer").trim(), now, data.get("independent")]);
+  }
+  const url = URL.createObjectURL(new Blob(["\uFEFF" + rows.map(row => row.map(quote).join(",")).join("\r\n") + "\r\n"],
+    {type:"text/csv;charset=utf-8"}));
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = "LR1516_round2_" + now.replaceAll(":","-") + ".csv";
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 30000);
+  document.getElementById("status").textContent = "CSV сформирован. Пришлите его организатору.";
+});
+</script>

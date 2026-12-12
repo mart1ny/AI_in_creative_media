@@ -1,0 +1,302 @@
+[
+  {
+    "id": "A1",
+    "theme": "industrial robotic arms on an assembly line",
+    "raw_sha256": "cd0d92534f1afc49c30f535a937b01f566490ba4a1d200005b10bb6147341bd6",
+    "content_dist": 0.48,
+    "style_dist": 1.0932,
+    "ssim": 0.7952,
+    "color_dist": 0.0368,
+    "edge": 0.13231,
+    "seconds": 34.592,
+    "evaluations": 43,
+    "losses_first": [
+      0.0,
+      98736.14311218262
+    ],
+    "losses_last": [
+      931473.1875,
+      10352.932214736938
+    ],
+    "sha256": "c1070bdd959cd6fa1f1a95728be1493c57ce66a99485c6090f8b3e08571e2487",
+    "clip_brief_raw": 16.00766944885254,
+    "clip_brief_final": 16.047189712524414,
+    "clip_theme_raw": 25.14749526977539,
+    "clip_theme_final": 26.220972061157227
+  },
+  {
+    "id": "B1",
+    "theme": "industrial robotic arms on an assembly line",
+    "raw_sha256": "cd0d92534f1afc49c30f535a937b01f566490ba4a1d200005b10bb6147341bd6",
+    "content_dist": 0.7819,
+    "style_dist": 0.8934,
+    "ssim": 0.7448,
+    "color_dist": 0.0322,
+    "edge": 0.13054,
+    "seconds": 34.867,
+    "evaluations": 44,
+    "losses_first": [
+      0.0,
+      98736.14311218262
+    ],
+    "losses_last": [
+      3131400.75,
+      2859.731614589691
+    ],
+    "sha256": "83b8236c40801b38bc64d49d909b91f1d0ec91714438d8f6cb1ec40b961fa3c8",
+    "clip_brief_raw": 16.00766944885254,
+    "clip_brief_final": 16.953506469726562,
+    "clip_theme_raw": 25.14749526977539,
+    "clip_theme_final": 25.794584274291992
+  },
+  {
+    "id": "A2",
+    "theme": "a walking legged robot",
+    "raw_sha256": "00770002c5b2e75c3286e6ce71ced1a5170a94e1393153dd8a8d3b2ce26d098c",
+    "content_dist": 0.5641,
+    "style_dist": 0.7307,
+    "ssim": 0.4205,
+    "color_dist": 0.0855,
+    "edge": 0.0894,
+    "seconds": 32.864,
+    "evaluations": 42,
+    "losses_first": [
+      0.0,
+      36507.182121276855
+    ],
+    "losses_last": [
+      485711.75,
+      7064.356207847595
+    ],
+    "sha256": "d07928b56aa4c2fc2227a139492ad727b9d580db4c8f0bbc614cc6fd9e0ef966",
+    "clip_brief_raw": 20.902698516845703,
+    "clip_brief_final": 18.92471694946289,
+    "clip_theme_raw": 26.652387619018555,
+    "clip_theme_final": 26.704524993896484
+  },
+  {
+    "id": "B2",
+    "theme": "a walking legged robot",
+    "raw_sha256": "00770002c5b2e75c3286e6ce71ced1a5170a94e1393153dd8a8d3b2ce26d098c",
+    "content_dist": 0.9061,
+    "style_dist": 0.6911,
+    "ssim": 0.3771,
+    "color_dist": 0.0835,
+    "edge": 0.09846,
+    "seconds": 35.639,
+    "evaluations": 44,
+    "losses_first": [
+      0.0,
+      36507.182121276855
+    ],
+    "losses_last": [
+      1849056.75,
+      2374.563068151474
+    ],
+    "sha256": "8e45803b2e21057b8227edac19fe68e1ad158db5b9c3d21aa95af6c105bb2953",
+    "clip_brief_raw": 20.902698516845703,
+    "clip_brief_final": 19.995243072509766,
+    "clip_theme_raw": 26.652387619018555,
+    "clip_theme_final": 25.205097198486328
+  },
+  {
+    "id": "A3",
+    "theme": "an underwater exploration drone",
+    "raw_sha256": "03a9b9bd9b34a64458c39b967fb8a9e93c404b0a7c3d60ccaf73055d743a4d7a",
+    "content_dist": 0.5484,
+    "style_dist": 0.8128,
+    "ssim": 0.5395,
+    "color_dist": 0.1267,
+    "edge": 0.09784,
+    "seconds": 33.862,
+    "evaluations": 43,
+    "losses_first": [
+      0.0,
+      38583.65535736084
+    ],
+    "losses_last": [
+      504839.875,
+      6751.387715339661
+    ],
+    "sha256": "4dbbc6c4634961eacecf0767dc7d91856bf477f1e675829b9d9a9b6b04e9e3c9",
+    "clip_brief_raw": 13.644468307495117,
+    "clip_brief_final": 12.926432609558105,
+    "clip_theme_raw": 24.41179084777832,
+    "clip_theme_final": 27.608871459960938
+  },
+  {
+    "id": "B3",
+    "theme": "an underwater exploration drone",
+    "raw_sha256": "03a9b9bd9b34a64458c39b967fb8a9e93c404b0a7c3d60ccaf73055d743a4d7a",
+    "content_dist": 0.8689,
+    "style_dist": 0.7445,
+    "ssim": 0.4976,
+    "color_dist": 0.1231,
+    "edge": 0.10154,
+    "seconds": 38.917,
+    "evaluations": 48,
+    "losses_first": [
+      0.0,
+      38583.65535736084
+    ],
+    "losses_last": [
+      1841365.75,
+      2404.108941555023
+    ],
+    "sha256": "f4b24b0aeff35cd0041a3c4093ee208dd06fd3df29fb6cd5e7ab20aefe7688c6",
+    "clip_brief_raw": 13.644468307495117,
+    "clip_brief_final": 14.386492729187012,
+    "clip_theme_raw": 24.41179084777832,
+    "clip_theme_final": 26.853525161743164
+  },
+  {
+    "id": "A4",
+    "theme": "a robot rover on the surface of Mars",
+    "raw_sha256": "63cb14ae7931becca78a4e4b372259cdaac82b0b2843c3303176ad6ec7a6a3c0",
+    "content_dist": 0.5754,
+    "style_dist": 0.7048,
+    "ssim": 0.5642,
+    "color_dist": 0.1342,
+    "edge": 0.08123,
+    "seconds": 34.349,
+    "evaluations": 43,
+    "losses_first": [
+      0.0,
+      29367.28000640869
+    ],
+    "losses_last": [
+      365109.3125,
+      6268.872022628784
+    ],
+    "sha256": "da4f6e8bd8cc973419769859716863f54b6d614ee198a24b47a5310dff8d21d0",
+    "clip_brief_raw": 15.040773391723633,
+    "clip_brief_final": 12.315942764282227,
+    "clip_theme_raw": 26.96089744567871,
+    "clip_theme_final": 27.504175186157227
+  },
+  {
+    "id": "B4",
+    "theme": "a robot rover on the surface of Mars",
+    "raw_sha256": "63cb14ae7931becca78a4e4b372259cdaac82b0b2843c3303176ad6ec7a6a3c0",
+    "content_dist": 0.8976,
+    "style_dist": 0.681,
+    "ssim": 0.4908,
+    "color_dist": 0.1282,
+    "edge": 0.08874,
+    "seconds": 33.785,
+    "evaluations": 43,
+    "losses_first": [
+      0.0,
+      29367.28000640869
+    ],
+    "losses_last": [
+      1495118.625,
+      2357.4285209178925
+    ],
+    "sha256": "35b6be3f58f860578a230dd3a9216654cd5431a0ba58753c3cf692237af91bf0",
+    "clip_brief_raw": 15.040773391723633,
+    "clip_brief_final": 11.311094284057617,
+    "clip_theme_raw": 26.96089744567871,
+    "clip_theme_final": 27.130348205566406
+  },
+  {
+    "id": "A5",
+    "theme": "a robotic arm sorting parcels",
+    "raw_sha256": "749dbfce90bb509cadcfad47f7f94141dcaaf17f922db93ff7aa48b3050a10a8",
+    "content_dist": 0.5193,
+    "style_dist": 0.8366,
+    "ssim": 0.6949,
+    "color_dist": 0.0283,
+    "edge": 0.10866,
+    "seconds": 34.067,
+    "evaluations": 43,
+    "losses_first": [
+      0.0,
+      53851.566314697266
+    ],
+    "losses_last": [
+      665958.4375,
+      8426.802158355713
+    ],
+    "sha256": "e7923b47bf6540230f70758b3306ff83f4efcda044e1244e00c68b7c57963ee1",
+    "clip_brief_raw": 11.360821723937988,
+    "clip_brief_final": 17.018211364746094,
+    "clip_theme_raw": 25.168842315673828,
+    "clip_theme_final": 27.700328826904297
+  },
+  {
+    "id": "B5",
+    "theme": "a robotic arm sorting parcels",
+    "raw_sha256": "749dbfce90bb509cadcfad47f7f94141dcaaf17f922db93ff7aa48b3050a10a8",
+    "content_dist": 0.8295,
+    "style_dist": 0.7405,
+    "ssim": 0.638,
+    "color_dist": 0.0231,
+    "edge": 0.11325,
+    "seconds": 34.462,
+    "evaluations": 44,
+    "losses_first": [
+      0.0,
+      53851.566314697266
+    ],
+    "losses_last": [
+      2420635.75,
+      2337.1852934360504
+    ],
+    "sha256": "d4aa594daf2a281e52ab005ffca8678cb7f972932f26799620fff1c8be2a51e6",
+    "clip_brief_raw": 11.360821723937988,
+    "clip_brief_final": 15.821245193481445,
+    "clip_theme_raw": 25.168842315673828,
+    "clip_theme_final": 26.152456283569336
+  },
+  {
+    "id": "A6",
+    "theme": "two small soccer robots competing",
+    "raw_sha256": "510b6e5bef5a4f7bf30f891ce75717c8a9b62cd09b89ff7458faa65ab1219c9e",
+    "content_dist": 0.53,
+    "style_dist": 0.7694,
+    "ssim": 0.5255,
+    "color_dist": 0.0302,
+    "edge": 0.09053,
+    "seconds": 34.027,
+    "evaluations": 43,
+    "losses_first": [
+      0.0,
+      46059.0934753418
+    ],
+    "losses_last": [
+      573068.125,
+      7854.834198951721
+    ],
+    "sha256": "4696b0df575516998827a8dbff90fbdfb276ce36b926ddf99128dd96d6ea025b",
+    "clip_brief_raw": 26.144527435302734,
+    "clip_brief_final": 19.151668548583984,
+    "clip_theme_raw": 26.526111602783203,
+    "clip_theme_final": 22.91659164428711
+  },
+  {
+    "id": "B6",
+    "theme": "two small soccer robots competing",
+    "raw_sha256": "510b6e5bef5a4f7bf30f891ce75717c8a9b62cd09b89ff7458faa65ab1219c9e",
+    "content_dist": 0.8121,
+    "style_dist": 0.6932,
+    "ssim": 0.4665,
+    "color_dist": 0.031,
+    "edge": 0.09868,
+    "seconds": 35.083,
+    "evaluations": 44,
+    "losses_first": [
+      0.0,
+      46059.0934753418
+    ],
+    "losses_last": [
+      2190647.25,
+      2435.155361890793
+    ],
+    "sha256": "49787a71e8c2f5ea677830ebcdacd53b69c71f436ac3884ccb64411af0313821",
+    "clip_brief_raw": 26.144527435302734,
+    "clip_brief_final": 18.865489959716797,
+    "clip_theme_raw": 26.526111602783203,
+    "clip_theme_final": 25.449392318725586
+  }
+]

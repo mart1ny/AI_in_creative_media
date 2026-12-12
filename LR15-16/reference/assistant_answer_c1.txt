@@ -1,0 +1,57 @@
+json
+[
+  {
+    "subject": "Industrial robotic arms working along an assembly line",
+    "setting": "Minimal factory backdrop with deep blue shadows",
+    "style": "3D render",
+    "lighting": "Glowing amber rim light",
+    "palette": ["blue", "amber"],
+    "composition": "wide negative space",
+    "avoid": ["people", "text", "logo"]
+  },
+  {
+    "subject": "Walking legged robot with articulated mechanical limbs",
+    "setting": "Minimal testing ground with deep blue shadows",
+    "style": "3D render",
+    "lighting": "Glowing amber rim light",
+    "palette": ["blue", "amber"],
+    "composition": "wide negative space",
+    "avoid": ["people", "text", "logo"]
+  },
+  {
+    "subject": "Underwater exploration drone with articulated sampling arm",
+    "setting": "Minimal ocean depths with deep blue shadows",
+    "style": "3D render",
+    "lighting": "Glowing amber rim light",
+    "palette": ["blue", "amber"],
+    "composition": "wide negative space",
+    "avoid": ["people", "text", "logo"]
+  },
+  {
+    "subject": "Robot rover with articulated arm exploring the Martian surface",
+    "setting": "Minimal Martian terrain with deep blue shadows",
+    "style": "3D render",
+    "lighting": "Glowing amber rim light",
+    "palette": ["blue", "amber"],
+    "composition": "wide negative space",
+    "avoid": ["people", "text", "logo"]
+  },
+  {
+    "subject": "Robotic arm sorting parcels on a conveyor belt",
+    "setting": "Minimal sorting facility with deep blue shadows",
+    "style": "3D render",
+    "lighting": "Glowing amber rim light",
+    "palette": ["blue", "amber"],
+    "composition": "wide negative space",
+    "avoid": ["people", "text", "logo"]
+  },
+  {
+    "subject": "Two small soccer robots competing for a ball",
+    "setting": "Minimal soccer arena with deep blue shadows",
+    "style": "3D render",
+    "lighting": "Glowing amber rim light",
+    "palette": ["blue", "amber"],
+    "composition": "wide negative space",
+    "avoid": ["people", "text", "logo"]
+  }
+]

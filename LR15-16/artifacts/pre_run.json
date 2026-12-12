@@ -1,0 +1,126 @@
+{
+  "variant": 3,
+  "client": 1,
+  "protocol_utc": "2026-12-12T10:41:54.443649+00:00",
+  "spec_sha256": "69837abe58717ef2a7b5257a2e6add359b4801f3f2a22bff980d566077eba7e6",
+  "prompts_sha256": "80ed9bb7f5585477657c1a388fbecbefcd4c247bb070b2b99e59f606ee2c214a",
+  "prompts": [
+    "industrial robot arms on a factory assembly line, one large glowing articulated robotic arm silhouette in front, deep blue and amber, clean editorial festival poster, no text, no logo, no people",
+    "walking legged robot with one raised glowing robotic manipulator arm, clear arm silhouette against a deep blue backdrop, amber edges, clean editorial festival poster, no text, no logo, no people",
+    "underwater exploration drone with a prominent glowing mechanical sampling arm extended, clear arm silhouette in deep blue water, amber highlights, clean editorial festival poster, no text, no logo, no people",
+    "Mars robot rover with one clearly silhouetted glowing mechanical arm raised, deep blue sky and amber dust, clean editorial robotics festival poster, no text, no logo, no people",
+    "large glowing industrial robot arm sorting parcels, clear articulated silhouette, deep blue warehouse and amber parcels, clean editorial festival poster, no text, no logo, no people",
+    "two small soccer robots competing for one ball, foreground robot with a large extended glowing mechanical arm silhouette, deep blue arena and amber accents, clean editorial festival poster, no text, no logo, no people"
+  ],
+  "themes": [
+    "industrial robotic arms on an assembly line",
+    "a walking legged robot",
+    "an underwater exploration drone",
+    "a robot rover on the surface of Mars",
+    "a robotic arm sorting parcels",
+    "two small soccer robots competing"
+  ],
+  "brief": "editorial poster concept for a robotics festival, glowing mechanical arm silhouette, deep blue and amber palette, clean composition, no text, no logo, no people",
+  "authorship_prompts": "Черновик Codex, редактура и проверки в журнале. Общие для A и B.",
+  "label": "Изображения созданы с применением ИИ.",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "torchvision": "0.29.1+cu130",
+  "diffusers": "0.32.2",
+  "transformers": "4.57.6",
+  "pillow": "13.0.0",
+  "numpy": "2.4.6",
+  "cuda": "13.0",
+  "cudnn": 92900,
+  "GPU": "Tesla T4",
+  "sd": {
+    "model": "stabilityai/sd-turbo",
+    "revision": "b261bac6fd2cf515557d5d0707481eafa0485ec2",
+    "device": "cuda",
+    "dtype": "torch.float16",
+    "seeds": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "noise_device": "cpu",
+    "size": 512,
+    "threads": 3,
+    "steps": 1,
+    "guidance": 0,
+    "cudnn_deterministic": true,
+    "cudnn_benchmark": false,
+    "cuda_matmul_tf32": false
+  },
+  "style": {
+    "file": "style_hokusai.jpg",
+    "sha256": "44a8486abdf0330a3fe6b586e407506e738fe075fe0b5dfc43961e358fda7206",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Great_Wave_off_Kanagawa.jpg",
+    "vgg": "VGG19_Weights.IMAGENET1K_V1",
+    "weight_file": "vgg19-dcbb9e9d.pth",
+    "threads": 3,
+    "device": "cpu",
+    "normalization": "ImageNet",
+    "scale": 10000.0,
+    "optimizer": "LBFGS, strong_wolfe, history_size=50, lr=1",
+    "settings": {
+      "A": {
+        "size": 192,
+        "content_layer": "relu4_2",
+        "style_layers": [
+          "relu1_1",
+          "relu2_1",
+          "relu3_1",
+          "relu4_1",
+          "relu5_1"
+        ],
+        "ratio": 0.01,
+        "init": "content",
+        "steps": 40,
+        "color": "full",
+        "seed": 101
+      },
+      "B": {
+        "size": 192,
+        "content_layer": "relu4_2",
+        "style_layers": [
+          "relu1_1",
+          "relu2_1",
+          "relu3_1",
+          "relu4_1",
+          "relu5_1"
+        ],
+        "ratio": 0.001,
+        "init": "content",
+        "steps": 40,
+        "color": "full",
+        "seed": 101
+      }
+    }
+  },
+  "post": {
+    "order": "after_style",
+    "amount": 1.0,
+    "sigma": 1.0,
+    "device": "cpu",
+    "threads": 3
+  },
+  "clip": {
+    "model": "openai/clip-vit-large-patch14",
+    "revision": "32bd64288804d66eefd0ccbe215aa642df71cc41",
+    "device": "cpu",
+    "threads": 3
+  },
+  "src_sha256": {
+    "lab09_llm.py": "8e9d3fb3ccbdc5713b85135b54e689c567f6df2b555dcf2d0634581830d163a3",
+    "run_variant3.py": "899a903ffd9363f0ab7b112a2f57a0f8fc26b12bccb4fb4e093283d64372522a",
+    "lab14_lib.py": "ea408f74cfa6d6efa91e6fdaa6a77dbdff8535e3985015b1988cedcedf95daa6",
+    "lab1516_lib.py": "b7d37dbbf27d25f2631266653474ac96fc554c507d752dc1581b763234e48fd6",
+    "variants1516.py": "025c72b31cf62a3bae92f8a40085240ae90baf80b7f359260b666c084fba7ec3",
+    "demo1516.py": "76187e11cbea56a01ff8291e2e55c57366a521f5845f77b61c50ce3e8f866e2f"
+  }
+}

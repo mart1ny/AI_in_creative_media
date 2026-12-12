@@ -1,0 +1,201 @@
+{
+  "variant": 3,
+  "client": 1,
+  "protocol_utc": "2026-12-12T10:41:54.443649+00:00",
+  "spec_sha256": "69837abe58717ef2a7b5257a2e6add359b4801f3f2a22bff980d566077eba7e6",
+  "prompts_sha256": "80ed9bb7f5585477657c1a388fbecbefcd4c247bb070b2b99e59f606ee2c214a",
+  "prompts": [
+    "industrial robot arms on a factory assembly line, one large glowing articulated robotic arm silhouette in front, deep blue and amber, clean editorial festival poster, no text, no logo, no people",
+    "walking legged robot with one raised glowing robotic manipulator arm, clear arm silhouette against a deep blue backdrop, amber edges, clean editorial festival poster, no text, no logo, no people",
+    "underwater exploration drone with a prominent glowing mechanical sampling arm extended, clear arm silhouette in deep blue water, amber highlights, clean editorial festival poster, no text, no logo, no people",
+    "Mars robot rover with one clearly silhouetted glowing mechanical arm raised, deep blue sky and amber dust, clean editorial robotics festival poster, no text, no logo, no people",
+    "large glowing industrial robot arm sorting parcels, clear articulated silhouette, deep blue warehouse and amber parcels, clean editorial festival poster, no text, no logo, no people",
+    "two small soccer robots competing for one ball, foreground robot with a large extended glowing mechanical arm silhouette, deep blue arena and amber accents, clean editorial festival poster, no text, no logo, no people"
+  ],
+  "themes": [
+    "industrial robotic arms on an assembly line",
+    "a walking legged robot",
+    "an underwater exploration drone",
+    "a robot rover on the surface of Mars",
+    "a robotic arm sorting parcels",
+    "two small soccer robots competing"
+  ],
+  "brief": "editorial poster concept for a robotics festival, glowing mechanical arm silhouette, deep blue and amber palette, clean composition, no text, no logo, no people",
+  "authorship_prompts": "Черновик Codex, редактура и проверки в журнале. Общие для A и B.",
+  "label": "Изображения созданы с применением ИИ.",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "torchvision": "0.29.1+cu130",
+  "diffusers": "0.32.2",
+  "transformers": "4.57.6",
+  "pillow": "13.0.0",
+  "numpy": "2.4.6",
+  "cuda": "13.0",
+  "cudnn": 92900,
+  "GPU": "Tesla T4",
+  "sd": {
+    "model": "stabilityai/sd-turbo",
+    "revision": "b261bac6fd2cf515557d5d0707481eafa0485ec2",
+    "device": "cuda",
+    "dtype": "torch.float16",
+    "seeds": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "noise_device": "cpu",
+    "size": 512,
+    "threads": 3,
+    "steps": 1,
+    "guidance": 0,
+    "cudnn_deterministic": true,
+    "cudnn_benchmark": false,
+    "cuda_matmul_tf32": false,
+    "scheduler": "EulerDiscreteScheduler"
+  },
+  "style": {
+    "file": "style_hokusai.jpg",
+    "sha256": "44a8486abdf0330a3fe6b586e407506e738fe075fe0b5dfc43961e358fda7206",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Great_Wave_off_Kanagawa.jpg",
+    "vgg": "VGG19_Weights.IMAGENET1K_V1",
+    "weight_file": "vgg19-dcbb9e9d.pth",
+    "threads": 3,
+    "device": "cpu",
+    "normalization": "ImageNet",
+    "scale": 10000.0,
+    "optimizer": "LBFGS, strong_wolfe, history_size=50, lr=1",
+    "settings": {
+      "A": {
+        "size": 192,
+        "content_layer": "relu4_2",
+        "style_layers": [
+          "relu1_1",
+          "relu2_1",
+          "relu3_1",
+          "relu4_1",
+          "relu5_1"
+        ],
+        "ratio": 0.01,
+        "init": "content",
+        "steps": 40,
+        "color": "full",
+        "seed": 101
+      },
+      "B": {
+        "size": 192,
+        "content_layer": "relu4_2",
+        "style_layers": [
+          "relu1_1",
+          "relu2_1",
+          "relu3_1",
+          "relu4_1",
+          "relu5_1"
+        ],
+        "ratio": 0.001,
+        "init": "content",
+        "steps": 40,
+        "color": "full",
+        "seed": 101
+      }
+    }
+  },
+  "post": {
+    "order": "after_style",
+    "amount": 1.0,
+    "sigma": 1.0,
+    "device": "cpu",
+    "threads": 3
+  },
+  "clip": {
+    "model": "openai/clip-vit-large-patch14",
+    "revision": "32bd64288804d66eefd0ccbe215aa642df71cc41",
+    "device": "cpu",
+    "threads": 3
+  },
+  "src_sha256": {
+    "lab09_llm.py": "8e9d3fb3ccbdc5713b85135b54e689c567f6df2b555dcf2d0634581830d163a3",
+    "run_variant3.py": "899a903ffd9363f0ab7b112a2f57a0f8fc26b12bccb4fb4e093283d64372522a",
+    "lab14_lib.py": "ea408f74cfa6d6efa91e6fdaa6a77dbdff8535e3985015b1988cedcedf95daa6",
+    "lab1516_lib.py": "b7d37dbbf27d25f2631266653474ac96fc554c507d752dc1581b763234e48fd6",
+    "variants1516.py": "025c72b31cf62a3bae92f8a40085240ae90baf80b7f359260b666c084fba7ec3",
+    "demo1516.py": "76187e11cbea56a01ff8291e2e55c57366a521f5845f77b61c50ce3e8f866e2f"
+  },
+  "diversity": {
+    "A": {
+      "raw": 0.32744354009628296,
+      "final": 0.32384783029556274
+    },
+    "B": {
+      "raw": 0.32744354009628296,
+      "final": 0.3036195933818817
+    }
+  },
+  "raw_runs": [
+    {
+      "id": 1,
+      "seed": 101,
+      "seconds": 2.718,
+      "sha256": "cd0d92534f1afc49c30f535a937b01f566490ba4a1d200005b10bb6147341bd6"
+    },
+    {
+      "id": 2,
+      "seed": 102,
+      "seconds": 0.427,
+      "sha256": "00770002c5b2e75c3286e6ce71ced1a5170a94e1393153dd8a8d3b2ce26d098c"
+    },
+    {
+      "id": 3,
+      "seed": 103,
+      "seconds": 0.383,
+      "sha256": "03a9b9bd9b34a64458c39b967fb8a9e93c404b0a7c3d60ccaf73055d743a4d7a"
+    },
+    {
+      "id": 4,
+      "seed": 104,
+      "seconds": 0.374,
+      "sha256": "63cb14ae7931becca78a4e4b372259cdaac82b0b2843c3303176ad6ec7a6a3c0"
+    },
+    {
+      "id": 5,
+      "seed": 105,
+      "seconds": 0.397,
+      "sha256": "749dbfce90bb509cadcfad47f7f94141dcaaf17f922db93ff7aa48b3050a10a8"
+    },
+    {
+      "id": 6,
+      "seed": 106,
+      "seconds": 0.398,
+      "sha256": "510b6e5bef5a4f7bf30f891ce75717c8a9b62cd09b89ff7458faa65ab1219c9e"
+    }
+  ],
+  "repeat": {
+    "raw_original": "cd0d92534f1afc49c30f535a937b01f566490ba4a1d200005b10bb6147341bd6",
+    "raw_repeat": "cd0d92534f1afc49c30f535a937b01f566490ba4a1d200005b10bb6147341bd6",
+    "gen_seconds": 0.379,
+    "final_original": "c1070bdd959cd6fa1f1a95728be1493c57ce66a99485c6090f8b3e08571e2487",
+    "final_repeat": "c1070bdd959cd6fa1f1a95728be1493c57ce66a99485c6090f8b3e08571e2487",
+    "post_seconds": 33.169,
+    "raw_equal": true,
+    "final_equal": true
+  },
+  "blind_seed": 3409009136888028372,
+  "final_hashes": {
+    "A1": "c1070bdd959cd6fa1f1a95728be1493c57ce66a99485c6090f8b3e08571e2487",
+    "B1": "83b8236c40801b38bc64d49d909b91f1d0ec91714438d8f6cb1ec40b961fa3c8",
+    "A2": "d07928b56aa4c2fc2227a139492ad727b9d580db4c8f0bbc614cc6fd9e0ef966",
+    "B2": "8e45803b2e21057b8227edac19fe68e1ad158db5b9c3d21aa95af6c105bb2953",
+    "A3": "4dbbc6c4634961eacecf0767dc7d91856bf477f1e675829b9d9a9b6b04e9e3c9",
+    "B3": "f4b24b0aeff35cd0041a3c4093ee208dd06fd3df29fb6cd5e7ab20aefe7688c6",
+    "A4": "da4f6e8bd8cc973419769859716863f54b6d614ee198a24b47a5310dff8d21d0",
+    "B4": "35b6be3f58f860578a230dd3a9216654cd5431a0ba58753c3cf692237af91bf0",
+    "A5": "e7923b47bf6540230f70758b3306ff83f4efcda044e1244e00c68b7c57963ee1",
+    "B5": "d4aa594daf2a281e52ab005ffca8678cb7f972932f26799620fff1c8be2a51e6",
+    "A6": "4696b0df575516998827a8dbff90fbdfb276ce36b926ddf99128dd96d6ea025b",
+    "B6": "49787a71e8c2f5ea677830ebcdacd53b69c71f436ac3884ccb64411af0313821"
+  },
+  "finished_utc": "2026-12-12T10:51:56.548590+00:00"
+}
